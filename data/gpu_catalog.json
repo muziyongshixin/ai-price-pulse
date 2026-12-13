@@ -1,0 +1,82 @@
+[
+  {
+    "gpu": "NVIDIA H200 SXM",
+    "vramGb": 141,
+    "bandwidthTbs": 4.8,
+    "provider": "RunPod",
+    "affiliateKey": "runpod",
+    "hourlyUsd": 3.59,
+    "spotUsd": 2.89,
+    "bestFor": "FP8 70B-405B inference & high-throughput serving"
+  },
+  {
+    "gpu": "NVIDIA H100 SXM",
+    "vramGb": 80,
+    "bandwidthTbs": 3.35,
+    "provider": "RunPod",
+    "affiliateKey": "runpod",
+    "hourlyUsd": 2.69,
+    "spotUsd": 1.99,
+    "bestFor": "Frontier fine-tuning & low-latency vLLM"
+  },
+  {
+    "gpu": "NVIDIA H100 PCIe",
+    "vramGb": 80,
+    "bandwidthTbs": 2.0,
+    "provider": "Vast.ai",
+    "affiliateKey": "vastai",
+    "hourlyUsd": 1.85,
+    "spotUsd": 1.45,
+    "bestFor": "Budget 80GB batch inference & evals"
+  },
+  {
+    "gpu": "NVIDIA A100 80GB SXM",
+    "vramGb": 80,
+    "bandwidthTbs": 2.0,
+    "provider": "Vultr",
+    "affiliateKey": "vultr",
+    "hourlyUsd": 1.79,
+    "spotUsd": 1.39,
+    "bestFor": "Reliable 70B Q4/FP8 hosting & LoRA training"
+  },
+  {
+    "gpu": "NVIDIA L40S",
+    "vramGb": 48,
+    "bandwidthTbs": 0.86,
+    "provider": "RunPod",
+    "affiliateKey": "runpod",
+    "hourlyUsd": 0.89,
+    "spotUsd": 0.69,
+    "bestFor": "Multimodal video/image generation & 32B models"
+  },
+  {
+    "gpu": "NVIDIA RTX 5090",
+    "vramGb": 32,
+    "bandwidthTbs": 1.79,
+    "provider": "Vast.ai",
+    "affiliateKey": "vastai",
+    "hourlyUsd": 0.62,
+    "spotUsd": 0.44,
+    "bestFor": "Fastest consumer VRAM value for 32B Q4 & Flux/ComfyUI"
+  },
+  {
+    "gpu": "NVIDIA RTX 4090",
+    "vramGb": 24,
+    "bandwidthTbs": 1.01,
+    "provider": "Vast.ai",
+    "affiliateKey": "vastai",
+    "hourlyUsd": 0.34,
+    "spotUsd": 0.24,
+    "bestFor": "Cheapest production 7B-14B & ComfyUI workflows"
+  },
+  {
+    "gpu": "NVIDIA A40 / RTX A6000",
+    "vramGb": 48,
+    "bandwidthTbs": 0.70,
+    "provider": "DigitalOcean",
+    "affiliateKey": "digitalocean",
+    "hourlyUsd": 0.76,
+    "spotUsd": 0.59,
+    "bestFor": "Managed cloud simplicity for 32B-70B Q4 inference"
+  }
+]

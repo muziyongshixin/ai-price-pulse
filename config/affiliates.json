@@ -1,0 +1,52 @@
+{
+  "siteUrl": "https://muziyongshixin.github.io/ai-price-pulse",
+  "siteName": "AI Price Pulse — Live LLM API & Cloud GPU Cost Tracker",
+  "disclosure": "Some links are affiliate links; we may earn a commission at no extra cost to you. Prices sync automatically every 6 hours from public provider catalogs.",
+  "affiliates": {
+    "runpod": {
+      "label": "Deploy on RunPod",
+      "url": "https://www.runpod.io/?ref=REPLACE_WITH_YOUR_REF",
+      "commissionNote": "Recurring GPU cloud referral"
+    },
+    "vastai": {
+      "label": "Rent on Vast.ai",
+      "url": "https://cloud.vast.ai/?ref_id=REPLACE_WITH_YOUR_REF",
+      "commissionNote": "GPU marketplace referral"
+    },
+    "digitalocean": {
+      "label": "Launch on DigitalOcean ($200 Credit)",
+      "url": "https://m.do.co/c/REPLACE_WITH_YOUR_REF",
+      "commissionNote": "Impact 10% recurring 12mo"
+    },
+    "vultr": {
+      "label": "Deploy on Vultr Cloud GPU",
+      "url": "https://www.vultr.com/?ref=REPLACE_WITH_YOUR_REF",
+      "commissionNote": "Vultr affiliate program"
+    },
+    "openrouter": {
+      "label": "Call via OpenRouter API",
+      "url": "https://openrouter.ai/?ref=REPLACE_WITH_YOUR_REF",
+      "commissionNote": "Unified LLM API gateway"
+    },
+    "apify": {
+      "label": "Automate Data with Apify MCP",
+      "url": "https://apify.com/?fpr=REPLACE_WITH_YOUR_REF",
+      "commissionNote": "FirstPromoter 20-30% recurring"
+    },
+    "n8n": {
+      "label": "Orchestrate with n8n Cloud",
+      "url": "https://n8n.partnerlinks.io/REPLACE_WITH_YOUR_REF",
+      "commissionNote": "PartnerStack 30% recurring 12mo"
+    },
+    "make": {
+      "label": "Automate with Make.com",
+      "url": "https://www.make.com/en/register?pc=REPLACE_WITH_YOUR_REF",
+      "commissionNote": "Direct 35% recurring 12mo"
+    },
+    "elevenlabs": {
+      "label": "Voice AI on ElevenLabs",
+      "url": "https://elevenlabs.io/?from=REPLACE_WITH_YOUR_REF",
+      "commissionNote": "PartnerStack 22% recurring 12mo"
+    }
+  }
+}
