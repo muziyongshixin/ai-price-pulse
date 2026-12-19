@@ -1,0 +1,23 @@
+# AI Price Pulse — Live LLM API & Cloud GPU Cost Tracker
+
+> Live auto-updated LLM API token prices and Cloud GPU hourly costs (updated 2026-12-19T12:30:10Z).
+
+## Machine-Readable Endpoints
+- Live JSON catalog: https://liyongzhi.xyz/ai-price-pulse/data/models.json
+
+## Latest Featured Model Prices (USD per 1M tokens)
+- Prime Intellect: INTELLECT-4 (free) (prime-intellect/intellect-4:free): input $0.0/1M, output $0.0/1M, context 1,048,576
+- Prime Intellect: INTELLECT-4 (prime-intellect/intellect-4): input $0.1/1M, output $0.4/1M, context 1,048,576
+- Meta: Muse Glimmer 1.5 (meta/muse-glimmer-1.5): input $0.3/1M, output $1.2/1M, context 1,048,576
+- Google: Gemini Helium (batch) (google/gemini-helium:batch): input $0.75/1M, output $3.75/1M, context 1,048,576
+- Google: Gemini Helium (google/gemini-helium): input $1.5/1M, output $7.5/1M, context 1,048,576
+- Google: Gemini Helium Latest (~google/gemini-helium-latest): input $1.5/1M, output $7.5/1M, context 1,048,576
+- Mistral: Mistral 5 Nano (mistralai/mistral-5-nano): input $0.042/1M, output $0.12/1M, context 1,048,576
+- Mistral: Mistral 5 Flash (mistralai/mistral-5-flash): input $0.084/1M, output $0.24/1M, context 1,048,576
+- Nex AGI: Nex-IC (nex-agi/nex-ic): input $0.6/1M, output $2.4/1M, context 262,144
+- Google: Lyria 4 (google/lyria-4): input $0.0/1M, output $0.0/1M, context 1,048,576
+- MagicPath: Juice 1 (juice/juice-1): input $3.2/1M, output $17.6/1M, context 32,000
+- ScaleDown: Toolcall Fast (free) (scaledown/toolcall-fast:free): input $0.0/1M, output $0.0/1M, context 100,000
+- DeepSeek: DeepSeek V4.1 Flash 1214 (batch) (deepseek/deepseek-v4.1-flash-1214:batch): input $0.05/1M, output $0.15/1M, context 1,048,576
+- DeepSeek: DeepSeek V4.1 Flash 1214 (deepseek/deepseek-v4.1-flash-1214): input $0.15/1M, output $0.6/1M, context 1,048,576
+- DeepSeek: DeepSeek V4.1 Flash 1214 (TEE) (deepseek/deepseek-v4.1-flash-1214:tee): input $0.55/1M, output $1.4/1M, context 1,048,576
