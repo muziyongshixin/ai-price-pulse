@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liyongzhi.xyz/ai-price-pulse/sitemap.xml
